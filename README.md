@@ -127,7 +127,7 @@ class User extends Model
         'posts:name'
     ];
 }
-
+```
 
 ## Usage
 
@@ -148,7 +148,7 @@ $users = User::search('what to look for')->get();
 
 When using request parameters, you can filter using query string parameters:
 
-```
+```bash
 /users?name=John&status=active&age[gt]=18&age[lt]=65&sort=-created_at
 ```
 
